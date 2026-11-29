@@ -60,7 +60,7 @@ MINI_PROJECT/
 
 4. Activate the virtual environment on Windows:
    ```bash
-   venv\Scripts\activate
+   .\venv\Scripts\Activate.ps1
    ```
 
 5. Install dependencies:
